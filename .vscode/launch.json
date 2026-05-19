@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "lldb",
+      "request": "launch",
+      "name": "Run Playground",
+      "cargo": {
+        "args": ["build", "--bin=playground"],
+        "filter": {
+          "name": "playground",
+          "kind": "bin"
+        }
+      },
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "initCommands": [
+        "settings set target.disable-aslr false"
+      ]
+    }
+  ]
+}
